@@ -37,7 +37,9 @@
 <urn:ekg-maturity:model-pages> a ga:Documentor ;
     ga:kind "maturity-model" ;
     ga:source "docs-fragments" ;
-    ga:route "pillar/" .
+    ga:route "pillar/" ;
+    ga:navigationProfile <urn:ekg-maturity:profile> ;
+    ga:order 10 .
 
 <urn:ekg-maturity:website> a ga:Target ;
     ga:scope <urn:ekg-maturity:scope> ;
@@ -137,7 +139,10 @@
 
 <urn:ekg-maturity:overview> a ga:Documentor ;
     ga:kind "maturity-overview" ;
-    ga:route "intro/overview/" .
+    ga:route "intro/overview/" ;
+    ga:navigationProfile <urn:ekg-maturity:profile> ;
+    ga:navigationParentPath "intro" ;
+    ga:order 10 .
 
 <urn:ekg-maturity:nav> a ga:Collector ;
     ga:kind "documentation-navigation" ;
