@@ -12,7 +12,7 @@
     ga:excludeSourcePath "pillar", "CNAME", "diagrams/out", "assets/sa.svg", "intro/overview.md" ;
     ga:target <urn:ekg-maturity:website> ;
     ga:documentor <urn:ekg-maturity:model-pages>, <urn:ekg-maturity:overview> ;
-    ga:collector <urn:ekg-maturity:diagram:maturity-model>,
+    ga:collector <urn:ekg-maturity:nav>, <urn:ekg-maturity:diagram:maturity-model>,
         <urn:ekg-maturity:source:0-model>,
         <urn:ekg-maturity:source:a-1-business-strategy-actuation>,
         <urn:ekg-maturity:source:a-2-business-model-elaboration>,
@@ -138,3 +138,8 @@
 <urn:ekg-maturity:overview> a ga:Documentor ;
     ga:kind "maturity-overview" ;
     ga:route "intro/overview/" .
+
+<urn:ekg-maturity:nav> a ga:Collector ;
+    ga:kind "documentation-navigation" ;
+    ga:source "docs" ;
+    ga:navigationProfile <urn:ekg-maturity:profile> .
