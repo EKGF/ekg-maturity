@@ -18,6 +18,9 @@
     .grid-line { stroke: #d4d4d4; stroke-width: 1; }
 
     @media (prefers-color-scheme: dark) {
+      .level-row { fill: transparent; }
+      .arrow { stroke: #fbbf24; }
+      #arrowhead polygon { fill: #fbbf24; }
       .level-text { fill: #f7fafc; }
       .level-subtitle { fill: #a0aec0; }
       .capability-text { fill: #1a1a1a; }
