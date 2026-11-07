@@ -101,3 +101,5 @@ EKG maturity model involves a wide range of tasks related to the deployment,
 maintenance, security, performance monitoring, and continuous improvement of the EKG.
 The goal is to ensure that the EKG is reliable, efficient, secure, 
 and able to meet the organization's needs.
+
+[^method]: See also EKGF Method at https://method.ekgf.org

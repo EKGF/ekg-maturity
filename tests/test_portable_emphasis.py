@@ -10,6 +10,11 @@ class PortableEmphasis(unittest.TestCase):
             self.assertIn(f"**{name}**", source)
             self.assertNotIn(f"^^{name}^^", source)
 
+    def test_operations_method_reference_has_its_source_definition(self):
+        source = (Path(__file__).resolve().parents[1] / "docs-fragments/pillar/technology/technology-execution/operations/background-and-intro.md").read_text()
+        self.assertIn("[^method]", source)
+        self.assertIn('[^method]: See also EKGF Method at https://method.ekgf.org', source)
+
 
 if __name__ == "__main__":
     unittest.main()
