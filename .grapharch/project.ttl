@@ -148,3 +148,7 @@
     ga:kind "documentation-navigation" ;
     ga:source "docs" ;
     ga:navigationProfile <urn:ekg-maturity:profile> .
+
+# The original shared dictionary supplies semantic abbreviations to every output.
+<urn:ekg-maturity> ga:collector <urn:ekg-maturity:abbreviations> .
+<urn:ekg-maturity:abbreviations> a ga:Collector; ga:kind "abbreviation-file"; ga:source "abbreviations.md" .
