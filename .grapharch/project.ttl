@@ -2,15 +2,16 @@
 @prefix dct: <http://purl.org/dc/terms/> .
 
 # Parallel GraphArch migration target. The existing MkDocs deployment is unchanged.
-# The scripted introduction landing still requires semantic conversion before
-# this complete-site target can publish successfully; unsupported HTML fails.
+# Content parity is being validated independently; unsupported constructs fail
+# rather than being omitted from this complete-site target.
 <urn:ekg-maturity> a ga:Project ;
     dct:title "EKG Maturity Model" ;
+    ga:repository <https://github.com/EKGF/ekg-maturity> ;
     ga:contentSource "docs" ;
     ga:includeRoot "." ;
-    ga:excludeSourcePath "pillar", "CNAME", "diagrams/out", "assets/sa.svg" ;
+    ga:excludeSourcePath "pillar", "CNAME", "diagrams/out", "assets/sa.svg", "intro/overview.md" ;
     ga:target <urn:ekg-maturity:website> ;
-    ga:documentor <urn:ekg-maturity:model-pages> ;
+    ga:documentor <urn:ekg-maturity:model-pages>, <urn:ekg-maturity:overview> ;
     ga:collector <urn:ekg-maturity:diagram:maturity-model>,
         <urn:ekg-maturity:source:0-model>,
         <urn:ekg-maturity:source:a-1-business-strategy-actuation>,
@@ -133,3 +134,7 @@
     ga:source "docs/diagrams/src/maturity-model.puml" ;
     ga:destination "docs/diagrams/out/maturity-model.svg" ;
     ga:rendererExecutable "plantuml" .
+
+<urn:ekg-maturity:overview> a ga:Documentor ;
+    ga:kind "maturity-overview" ;
+    ga:route "intro/overview/" .

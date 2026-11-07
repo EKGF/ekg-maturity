@@ -33,7 +33,7 @@ for the appropriate context.
 - [ ] All data sets that are on-boarded into the EKG are coming from the authoritative sources.
       There are no man-in-the-middle systems.
       The goal is direct from the authoritative source to the target system for in-scope use cases.
-      Must get <ins>the most granular data</ins> directly from the authoritative sources.
+      Must get **the most granular data** directly from the authoritative sources.
 - [ ] All datasets are _"self-describing datasets" (SDDs)_.[^principle5]
 - [ ] Policy---All data is obtained from the EKG as the authoritative source.
       Do not go directly to the originating source of the data.
