@@ -8,10 +8,11 @@
     dct:title "EKG Maturity Model" ;
     ga:contentSource "docs" ;
     ga:includeRoot "." ;
-    ga:excludeSourcePath "pillar", "CNAME", "diagrams/out" ;
+    ga:excludeSourcePath "pillar", "CNAME", "diagrams/out", "assets/sa.svg" ;
     ga:target <urn:ekg-maturity:website> ;
     ga:documentor <urn:ekg-maturity:model-pages> ;
-    ga:collector <urn:ekg-maturity:source:0-model>,
+    ga:collector <urn:ekg-maturity:diagram:maturity-model>,
+        <urn:ekg-maturity:source:0-model>,
         <urn:ekg-maturity:source:a-1-business-strategy-actuation>,
         <urn:ekg-maturity:source:a-2-business-model-elaboration>,
         <urn:ekg-maturity:source:a-3-business-enablers>,
@@ -126,3 +127,9 @@
 <urn:ekg-maturity:source:d-technology-pillar> a ga:Collector ;
     ga:kind "rdf-file" ;
     ga:source "metadata/d-technology-pillar.ttl" .
+
+<urn:ekg-maturity:diagram:maturity-model> a ga:Collector ;
+    ga:kind "plantuml-file" ;
+    ga:source "docs/diagrams/src/maturity-model.puml" ;
+    ga:destination "docs/diagrams/out/maturity-model.svg" ;
+    ga:rendererExecutable "plantuml" .
