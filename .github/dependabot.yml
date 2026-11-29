@@ -4,10 +4,9 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "02:00"
-      timezone: "UTC"
+      interval: cron
+      cronjob: "11 3 * * *"
+      timezone: Etc/UTC
     commit-message:
       prefix: "ci"
       include: "scope"
