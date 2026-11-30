@@ -16,6 +16,7 @@ watch:
   - docs-fragments
 theme:
   name: material
+  custom_dir: docs-overrides
   language: en
   font:
     text: Roboto
