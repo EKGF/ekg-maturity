@@ -1,11 +1,11 @@
-### Contribution to the Enterprise
+## Contribution to the Enterprise
 
 Considering the above on the state, imperatives and
 opportunities in an enterprise’s risk management practices,
 we highlight below a few key focus areas where EKG can
 help/enable enterprises:
 
-## _Holistic, inter-related, strategy aligned and performance monitoring integrated risk management_
+### _Holistic, inter-related, strategy aligned and performance monitoring integrated risk management_
 
 The topical approaches to risk management is a direct result
 of the silos of operations in various enterprise units.
@@ -26,7 +26,7 @@ EKGs can help align risk factors with metrics in
 performance management, thus helping in use of more
 effective quantitative objective metrics in risk monitoring.
 
-## _Evaluation and prioritization of emerging risks through explorative analysis:_
+### _Evaluation and prioritization of emerging risks through explorative analysis:_
 
 Specialised areas of risk dominate focus of risk management,
 while strategic issues require a coordinated action across
