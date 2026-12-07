@@ -7,24 +7,13 @@ working with code in this repository.
 
 EKG Maturity is the Maturity Model for the Enterprise Knowledge Graph
 (EKG). The repository contains Markdown-based documentation that
-generates a website at https://maturity.ekgf.org using MkDocs
-Material.
+generates a website at https://maturity.ekgf.org using GraphArch.
 
 ## Build commands
 
-```bash
-gmake install                # Install all dependencies (brew packages + Python)
-gmake docs-build             # Build the static HTML site
-gmake docs-serve             # Serve locally with live reload (strict mode)
-gmake docs-serve-non-strict  # Serve without strict mode (ignores warnings)
-gmake docs-serve-fresh       # Clean PlantUML diagrams then serve
-gmake docs-serve-debug       # Serve with verbose output
-gmake info                   # Show environment info (Python, MkDocs versions)
-gmake clean                  # Remove site/, .venv/, and lock files
-```
-
-The project uses `uv` for Python package management. Dependencies are
-defined in `pyproject.toml` and require Python 3.14.2.
+Use the GraphArch command in [README.md](README.md). The production definitions
+live in `.grapharch/project.ttl`. The [docs workflow](.github/workflows/docs.yml)
+pins the generator, builds the website and PDF, and deploys to GitHub Pages.
 
 ## Architecture
 

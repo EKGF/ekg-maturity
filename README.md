@@ -8,7 +8,7 @@ based source documents of EKG Maturity, the Maturity Model for the EKG.
 ## Website
 
 The content in this repository is used to generate a website ([https://maturity.ekgf.org](https://maturity.ekgf.org))
-using the [MkDocs](https://squidfunk.github.io/mkdocs-material/) tool.
+using [GraphArch](https://github.com/EKGF/grapharch).
 All content is in Markdown format and can be found in the [./docs](./docs) 
 or [./docs-fragments](./docs-fragments) directories.
 
@@ -102,37 +102,19 @@ ASCII files.
   if you're planning to write a lot of content then it makes sense to
   install the "community edition" (free) and get used to IntelliJ.
 
-## Install components
+## Build the website
 
-If you want to run the website on your local
-machine to see your content before committing
-it to GitHub you can do so by first installing
-all the components around "MkDocs" which is a
-Python program with a lot of sub-components.
+Use the GraphArch revision pinned in [the publishing workflow](.github/workflows/docs.yml)
+and have the PlantUML MIT renderer on your path. Run from the repository root
+with a GitHub token that can read the repository.
 
-You can install this as follows:
-
-```shell
-make docs-install
+```sh
+grapharch publication build-site --strict=warning \
+  --source . --definitions .grapharch/project.ttl \
+  --project urn:ekg-maturity --target urn:ekg-maturity:website \
+  --output-root output/grapharch
+python3 -m http.server --directory output/grapharch/maturity 8000
 ```
 
-The above command assumes you're doing this
-on a MacOS machine. It has not been tested
-on Windows or Linux (but it may work).
-
-## Build steps
-
-To construct the website from all the various Markdown documents in this repository we use
-the `mkdocs` command which can be installed by executing `make docs-install` from the
-root directory of your git clone.
-
-Then building the static HTML website can be done with this command:
-```shell
-make docs-build
-```
-
-Then serving the static HTML website locally on your own computer:
-```shell
-make docs-serve
-```
-
+The publishing workflow validates the site on pull requests and deploys successful
+`main` builds to GitHub Pages.
