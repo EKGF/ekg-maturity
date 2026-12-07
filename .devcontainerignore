@@ -1,7 +1,7 @@
 **/.git
 **/.venv
 **/node_modules
-**/site
+**/output/grapharch
 **/__pycache__
 **/*.pyc
 **/.pytest_cache

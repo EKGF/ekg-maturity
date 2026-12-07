@@ -88,7 +88,7 @@ This document will refer---for each capability---to the five maturity levels.
   for business-critical strategic use cases. 
 - Resources for the design and build of operational systems are defined 
   and coordinated. 
-- The knowledge graph is now really an <ins>Enterprise</ins> 
+- The knowledge graph is now really an **Enterprise** 
   Knowledge Graph (EKG) that serves as the **_semantic data mesh_**
   for the organization.
 - Ownership, governance, and funding are managed at the enterprise level and 
