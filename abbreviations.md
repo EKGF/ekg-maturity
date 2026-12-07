@@ -14,11 +14,8 @@
 *[PDCA]: Plan, Do, Check, Act
 *[PR]: Pull Request
 *[RDF]: Resource Definition Framework, the standard that defines the basic building block of a semantic graph: the so-called "triple" i.e. an RDF-statement
-*[SDD]: Self-describing dataset
 *[SDD]: Self-describing dataset, an EKGF standard
 *[SHACL]: Shapes Constraint Language, a W3C standard
 *[SPARQL]: SPARQL Protocol and RDF Query Language, a W3C standard
 *[SUDA]: Sense, Understand, Decide, Act
 *[W3C]: World Wide Web Consortium
-*[W3C]: World Wide Web Consortium
-[//]: # (this file is not placed in the ./docs directory to avoid MkDocs warnings)

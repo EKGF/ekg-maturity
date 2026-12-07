@@ -1,13 +1,10 @@
-mkdocs-infra:
+documentation-infra:
   - changed-files:
       any-glob-to-any-file:
         - Makefile
-        - mkdocs.yml
-        - docs-overrides/**
+        - .grapharch/**
         - docs/assets/**
-        - docs/stylesheets/**
         - '**/CNAME'
-        - .tool-versions
         - README.md
 
 github-actions:

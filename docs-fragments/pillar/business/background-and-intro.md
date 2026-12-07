@@ -187,8 +187,8 @@ into focus the following requirements of capability:
 :   How can decision-making be practiced in scenarios which require constant
     revalidation and conflict resolution, as new facts become known?
 
-_<ins>An EKG is a key organizational capability to enable Explorative Execution
-using a SUDA mental model</ins>_, through the following core features:
+_**An EKG is a key organizational capability to enable Explorative Execution
+using a SUDA mental model**_, through the following core features:
 
 **SENSE**
 

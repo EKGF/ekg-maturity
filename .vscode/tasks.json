@@ -4,9 +4,9 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "build-all",
+            "label": "Build documentation",
             "type": "shell",
-            "command": "./build-all.sh",
+            "command": "make docs-build",
             "group": {
                 "kind": "build",
                 "isDefault": true

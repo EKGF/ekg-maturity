@@ -49,10 +49,10 @@ _Environmental, Social and Governance (ESG)_ rating.
 Which considers, the "Exposure" that measures a company’s vulnerability
 or susceptibility to risk, and the "Management" actions taken to address
 a risk issue. 
-The assessment may employ a ^^Qualitative^^ risk technique, such has,
+The assessment may employ a **Qualitative** risk technique, such has,
 a probability and impact matrix, a risk categorization, 
 a risk frequency ranking, or a risk urgency prioritization. 
-It may also use a ^^Quantitative^^ risk method that employs 
+It may also use a **Quantitative** risk method that employs 
 weighted outcome, probability ratio and expected Business Value analysis.
 Finally, it may employ a multiple factor scoring methodology, 
 similar to the CDP global disclosure system that recognizes 

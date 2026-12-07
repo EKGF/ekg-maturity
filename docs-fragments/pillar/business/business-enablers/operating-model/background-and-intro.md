@@ -51,7 +51,7 @@ enabling Enterprises to assess and select appropriate features in their Operatin
 **_Trade-offs between Individual Efficiency and Overall Effectiveness in the business processes_**
 
 A key challenge many enterprises face is in the choice between improving efficiencies focused on individual
-business processes <ins>and</ins> effectiveness of the overall end-to-end business flow.
+business processes **and** effectiveness of the overall end-to-end business flow.
 In the introductory section, we have introduced the idea of using Business Identities as intuitive anchor for
 an Enterprise’s engagement with its stakeholders.
 To address the trade-off challenge on individual vs collective efficiency in its business processes,

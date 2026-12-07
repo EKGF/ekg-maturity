@@ -1,0 +1,150 @@
+@prefix ga: <https://ekgf.org/ontology/grapharch#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Production configuration for maturity.ekgf.org.
+<urn:ekg-maturity> a ga:Project ;
+    dct:title "EKG Maturity Model" ;
+    ga:repository <https://github.com/EKGF/ekg-maturity> ;
+    ga:contentSource "docs" ;
+    ga:includeRoot "." ;
+    ga:excludeSourcePath "pillar", "CNAME", "diagrams/out", "assets/sa.svg", "intro/overview.md" ;
+    ga:target <urn:ekg-maturity:website> ;
+    ga:documentor <urn:ekg-maturity:model-pages>, <urn:ekg-maturity:overview> ;
+    ga:collector <urn:ekg-maturity:nav>, <urn:ekg-maturity:diagram:maturity-model>,
+        <urn:ekg-maturity:source:0-model>,
+        <urn:ekg-maturity:source:a-1-business-strategy-actuation>,
+        <urn:ekg-maturity:source:a-2-business-model-elaboration>,
+        <urn:ekg-maturity:source:a-3-business-enablers>,
+        <urn:ekg-maturity:source:a-business-pillar>,
+        <urn:ekg-maturity:source:b-1-executive-leadership>,
+        <urn:ekg-maturity:source:b-2-product-ownership>,
+        <urn:ekg-maturity:source:b-3-delivery-management>,
+        <urn:ekg-maturity:source:b-4-organizational-culture>,
+        <urn:ekg-maturity:source:b-5-organizational-capabilities>,
+        <urn:ekg-maturity:source:b-organization-pillar>,
+        <urn:ekg-maturity:source:c-1-data-strategy>,
+        <urn:ekg-maturity:source:c-2-data-architecture>,
+        <urn:ekg-maturity:source:c-3-data-quality>,
+        <urn:ekg-maturity:source:c-4-data-governance>,
+        <urn:ekg-maturity:source:c-data-pillar>,
+        <urn:ekg-maturity:source:d-1-technology-strategy>,
+        <urn:ekg-maturity:source:d-2-technology-execution>,
+        <urn:ekg-maturity:source:d-3-user-interface>,
+        <urn:ekg-maturity:source:d-technology-pillar> .
+
+<urn:ekg-maturity:model-pages> a ga:DocumentorUse ; ga:documentorType ga:MaturityModelDocumentor ;
+    ga:source "docs-fragments" ;
+    ga:route "pillar/" ;
+    ga:navigationProfile <urn:ekg-maturity:profile> ;
+    ga:order 10 .
+
+<urn:ekg-maturity:website> a ga:Target ;
+    ga:scope <urn:ekg-maturity:scope> ;
+    ga:profile <urn:ekg-maturity:profile> ;
+    ga:renderer ga:WebsiteRenderer ;
+    ga:destination "maturity" ;
+    ga:thisVersion <https://maturity.ekgf.org/> .
+<urn:ekg-maturity:scope> a ga:Scope .
+<urn:ekg-maturity:profile> a ga:Profile ;
+    ga:omitChapter ga:DataChapter ;
+    ga:theme ga:EkgfTheme ; ga:siteFooter <https://ekgf.org/ontology/grapharch/theme/ekgf#documentation-footer> ; ga:searchHighlight true ;
+    ga:sidebarFollowsTab true ; ga:linkedContentTabs true ;
+    ga:layout "documentation" .
+
+<urn:ekg-maturity:source:0-model> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/0-model.ttl" .
+
+<urn:ekg-maturity:source:a-1-business-strategy-actuation> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/a-1-business-strategy-actuation.ttl" .
+
+<urn:ekg-maturity:source:a-2-business-model-elaboration> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/a-2-business-model-elaboration.ttl" .
+
+<urn:ekg-maturity:source:a-3-business-enablers> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/a-3-business-enablers.ttl" .
+
+<urn:ekg-maturity:source:a-business-pillar> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/a-business-pillar.ttl" .
+
+<urn:ekg-maturity:source:b-1-executive-leadership> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/b-1-executive-leadership.ttl" .
+
+<urn:ekg-maturity:source:b-2-product-ownership> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/b-2-product-ownership.ttl" .
+
+<urn:ekg-maturity:source:b-3-delivery-management> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/b-3-delivery-management.ttl" .
+
+<urn:ekg-maturity:source:b-4-organizational-culture> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/b-4-organizational-culture.ttl" .
+
+<urn:ekg-maturity:source:b-5-organizational-capabilities> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/b-5-organizational-capabilities.ttl" .
+
+<urn:ekg-maturity:source:b-organization-pillar> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/b-organization-pillar.ttl" .
+
+<urn:ekg-maturity:source:c-1-data-strategy> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/c-1-data-strategy.ttl" .
+
+<urn:ekg-maturity:source:c-2-data-architecture> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/c-2-data-architecture.ttl" .
+
+<urn:ekg-maturity:source:c-3-data-quality> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/c-3-data-quality.ttl" .
+
+<urn:ekg-maturity:source:c-4-data-governance> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/c-4-data-governance.ttl" .
+
+<urn:ekg-maturity:source:c-data-pillar> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/c-data-pillar.ttl" .
+
+<urn:ekg-maturity:source:d-1-technology-strategy> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/d-1-technology-strategy.ttl" .
+
+<urn:ekg-maturity:source:d-2-technology-execution> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/d-2-technology-execution.ttl" .
+
+<urn:ekg-maturity:source:d-3-user-interface> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/d-3-user-interface.ttl" .
+
+<urn:ekg-maturity:source:d-technology-pillar> a ga:CollectorUse ; ga:collectorType ga:RdfFileCollector ;
+    ga:source "metadata/d-technology-pillar.ttl" .
+
+<urn:ekg-maturity:diagram:maturity-model> a ga:CollectorUse ; ga:collectorType ga:PlantUmlFileCollector ;
+    ga:source "docs/diagrams/src/maturity-model.puml" ;
+    ga:destination "docs/diagrams/out/maturity-model.svg" ; ga:darkDestination "docs/diagrams/out/maturity-model_dark.svg" ; ga:lightThemeInclude "docs/diagrams/include/themes/light.puml" ; ga:darkThemeInclude "docs/diagrams/include/themes/dark.puml" .
+
+<urn:ekg-maturity:overview> a ga:DocumentorUse ; ga:documentorType ga:MaturityOverviewDocumentor ;
+    ga:route "intro/overview/" ;
+    ga:navigationProfile <urn:ekg-maturity:profile> ;
+    ga:navigationParentPath "intro" ;
+    ga:order 10 .
+
+<urn:ekg-maturity:nav> a ga:CollectorUse ; ga:collectorType ga:DocumentationNavigationCollector ;
+    ga:source "docs" ;
+    ga:navigationProfile <urn:ekg-maturity:profile> .
+
+# The original shared dictionary supplies semantic abbreviations to every output.
+<urn:ekg-maturity> ga:collector <urn:ekg-maturity:abbreviations> .
+<urn:ekg-maturity:abbreviations> a ga:CollectorUse ; ga:collectorType ga:AbbreviationFileCollector; ga:source "abbreviations.md" .
+
+<urn:ekg-maturity:profile> ga:umbrella <https://ekgf.org/ontology/grapharch/theme/ekgf#umbrella> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#umbrella> ga:umbrellaMember <https://ekgf.org/ontology/grapharch/theme/ekgf#member-method>, <https://ekgf.org/ontology/grapharch/theme/ekgf#member-catalog>, <https://ekgf.org/ontology/grapharch/theme/ekgf#member-maturity>, <https://ekgf.org/ontology/grapharch/theme/ekgf#member-principles> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-method> a ga:UmbrellaMember ; dct:title "Method" ; ga:order 5 ;
+    dct:description "The Use Case Tree Method for designing and delivering enterprise knowledge graphs" ;
+    ga:url "https://method.ekgf.org/" ; ga:repository <https://github.com/EKGF/ekg-method> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-catalog> a ga:UmbrellaMember ; dct:title "Catalog" ; ga:order 6 ;
+    dct:description "A catalogue of enterprise knowledge graph use cases" ;
+    ga:url "https://catalog.ekgf.org/use-case/client-360/" ; ga:repository <https://github.com/EKGF/ekg-catalog> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-maturity> a ga:UmbrellaMember ; dct:title "Maturity Model" ; ga:order 7 ;
+    dct:description "Assess and advance enterprise knowledge graph maturity" ;
+    ga:url "https://maturity.ekgf.org/" ; ga:repository <https://github.com/EKGF/ekg-maturity> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-principles> a ga:UmbrellaMember ; dct:title "Principles" ; ga:order 8 ;
+    dct:description "The principles behind enterprise knowledge graphs" ;
+    ga:url "https://principles.ekgf.org/principle/#10-principles" ; ga:repository <https://github.com/EKGF/ekg-principles> .
+
+<urn:ekg-maturity> ga:collector <urn:ekg-maturity:github-contributors> .
+<urn:ekg-maturity:github-contributors> a ga:CollectorUse ;
+    ga:collectorType ga:GitHubContributorCollector ;
+    ga:source "https://api.github.com/" .

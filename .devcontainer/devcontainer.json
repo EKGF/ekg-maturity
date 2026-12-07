@@ -1,7 +1,6 @@
 {
   "name": "EKG Maturity Documentation",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-  
   "features": {
     "ghcr.io/devcontainers/features/python:1": {
       "version": "3.14"
@@ -9,17 +8,13 @@
     "ghcr.io/devcontainers/features/git:1": {},
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
-
-  "postCreateCommand": "bash .devcontainer/post-create.sh",
-
   "customizations": {
     "vscode": {
       "extensions": [
         "esbenp.prettier-vscode",
         "DavidAnson.vscode-markdownlint",
         "ms-python.python",
-        "ms-python.vscode-pylance",
-        "squidfunk.mkdocs-material"
+        "ms-python.vscode-pylance"
       ],
       "settings": {
         "python.defaultInterpreterPath": "/usr/local/bin/python",
@@ -33,7 +28,9 @@
         "[markdown]": {
           "editor.formatOnSave": true,
           "editor.defaultFormatter": "esbenp.prettier-vscode",
-          "editor.rulers": [70],
+          "editor.rulers": [
+            70
+          ],
           "editor.wordWrap": "off"
         },
         "markdownlint.run": "onSave",
@@ -43,13 +40,8 @@
       }
     }
   },
-
-  "remoteEnv": {
-    "VIRTUAL_ENV": "${containerWorkspaceFolder}/.venv",
-    "PATH": "${containerWorkspaceFolder}/.venv/bin:${env:HOME}/.cargo/bin:${containerEnv:PATH}"
-  },
-
-  "forwardPorts": [8000],
-
+  "forwardPorts": [
+    8000
+  ],
   "postStartCommand": "echo 'Dev container ready!'"
 }

@@ -20,5 +20,5 @@ and impact analysis.
 The days of getting in a room and relying on meetings is quickly 
 coming to an end.
 AI, Bayesian Analysis, Game Theory, MCDA, and Heuristics can help, 
-but <ins>only</ins> if we can guide them properly using EKGs.
+but **only** if we can guide them properly using EKGs.
 

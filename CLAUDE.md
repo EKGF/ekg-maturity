@@ -7,32 +7,20 @@ working with code in this repository.
 
 EKG Maturity is the Maturity Model for the Enterprise Knowledge Graph
 (EKG). The repository contains Markdown-based documentation that
-generates a website at https://maturity.ekgf.org using MkDocs
-Material.
+generates a website at https://maturity.ekgf.org using GraphArch.
 
 ## Build commands
 
-```bash
-gmake install                # Install all dependencies (brew packages + Python)
-gmake docs-build             # Build the static HTML site
-gmake docs-serve             # Serve locally with live reload (strict mode)
-gmake docs-serve-non-strict  # Serve without strict mode (ignores warnings)
-gmake docs-serve-fresh       # Clean PlantUML diagrams then serve
-gmake docs-serve-debug       # Serve with verbose output
-gmake info                   # Show environment info (Python, MkDocs versions)
-gmake clean                  # Remove site/, .venv/, and lock files
-```
-
-The project uses `uv` for Python package management. Dependencies are
-defined in `pyproject.toml` and require Python 3.14.2.
+Use the GraphArch command in [README.md](README.md). The production definitions
+live in `.grapharch/project.ttl`. The [docs workflow](.github/workflows/docs.yml)
+pins the generator, builds the website and PDF, and deploys to GitHub Pages.
 
 ## Architecture
 
 ### Content structure
 
 - `docs/` - Main documentation source (Markdown files)
-- `docs-fragments/` - Reusable content fragments included via
-  `include-markdown` plugin
+- `docs-fragments/` - Markdown incorporated into the generated model pages
 - `metadata/` - RDF/Turtle files (`.ttl`) defining the maturity model
   structure
 - `docs/diagrams/src/` - PlantUML source files (`.puml`)
@@ -51,23 +39,13 @@ The model is defined in RDF 1.1 Turtle files under `metadata/`:
 - `d-technology-pillar.ttl` + `d-1-*.ttl` through `d-3-*.ttl` -
   Technology pillar
 
-The `docs/generate_maturity_model.py` script uses `ekglib` to parse
-these Turtle files and generate pages under `docs/pillar/` during
-build (via the `gen-files` plugin).
+GraphArch's maturity documentor combines the RDF model with the authored
+Markdown fragments and publishes the model under `pillar/`.
 
 ### Navigation
 
-Navigation uses the mkdocs-awesome-pages plugin. Each directory can
-have a `.pages.yaml` file to control page ordering and titles. The
-main navigation structure is defined in `docs/.pages.yaml`.
-
-### Key MkDocs plugins
-
-- `material-ekgf` - Custom EKGF theme extensions
-- `build_plantuml` - PlantUML diagram rendering (server-side)
-- `include-markdown` - Include content from `docs-fragments/`
-- `gen-files` - Runs `generate_maturity_model.py` during build
-- `git-revision-date-localized` - Adds last-updated timestamps
+GraphArch reads `.pages.yaml` to order and label authored navigation.
+The top-level navigation is defined in `docs/.pages.yaml`.
 
 ## Content guidelines
 
@@ -97,7 +75,7 @@ The project uses markdownlint (config in `.markdownlint.json`):
 Run manually with:
 
 ```bash
-markdownlint '**/*.md' --ignore node_modules --ignore site
+markdownlint '**/*.md' --ignore node_modules --ignore output
 ```
 
 ## Git workflow
