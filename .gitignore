@@ -2,7 +2,7 @@
 .venv/
 venv/
 __pypackages__/
-site/
+/output/grapharch/
 poetry.lock
 .DS_Store
 .texpadtmp

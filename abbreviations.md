@@ -19,4 +19,3 @@
 *[SPARQL]: SPARQL Protocol and RDF Query Language, a W3C standard
 *[SUDA]: Sense, Understand, Decide, Act
 *[W3C]: World Wide Web Consortium
-[//]: # (this file is not placed in the ./docs directory to avoid MkDocs warnings)

@@ -9,8 +9,8 @@ based source documents of EKG Maturity, the Maturity Model for the EKG.
 
 The content in this repository is used to generate a website ([https://maturity.ekgf.org](https://maturity.ekgf.org))
 using [GraphArch](https://github.com/EKGF/grapharch).
-All content is in Markdown format and can be found in the [./docs](./docs) 
-or [./docs-fragments](./docs-fragments) directories.
+The authored Markdown is in [docs](./docs) and [docs-fragments](./docs-fragments).
+The RDF model is in [metadata](./metadata).
 
 ## License
 
@@ -109,11 +109,8 @@ and have the PlantUML MIT renderer on your path. Run from the repository root
 with a GitHub token that can read the repository.
 
 ```sh
-grapharch publication build-site --strict=warning \
-  --source . --definitions .grapharch/project.ttl \
-  --project urn:ekg-maturity --target urn:ekg-maturity:website \
-  --output-root output/grapharch
-python3 -m http.server --directory output/grapharch/maturity 8000
+make docs-build
+make docs-serve
 ```
 
 The publishing workflow validates the site on pull requests and deploys successful

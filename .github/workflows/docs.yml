@@ -56,14 +56,7 @@ jobs:
         working-directory: maturity
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: >-
-          ../grapharch-tool/target/release/grapharch publication build-site
-          --strict=warning
-          --source .
-          --definitions .grapharch/project.ttl
-          --project urn:ekg-maturity
-          --target urn:ekg-maturity:website
-          --output-root output/grapharch
+        run: make docs-build GRAPHARCH=../grapharch-tool/target/release/grapharch
 
       - name: Verify the site layout and package the custom domain
         working-directory: maturity
