@@ -26,7 +26,7 @@ implements business processes and IT.
 
 An operating model has two dimensions which are (1) business process standardization and (2) integration:
 
-1. According to Ross, Weil and Robertson (2006), <ins>standardization</ins>
+1. According to Ross, Weil and Robertson (2006), **standardization**
    of business processes can be defined as; _“defining exactly how a process
    will be executed regardless of who is performing the process or where it 
    is completed. Process standardization delivers efficiency and predictability
@@ -36,7 +36,7 @@ An operating model has two dimensions which are (1) business process standardiza
    However, it comes at a price since the more business processes are standardized,
    the more difficult it is to tailor services and products for specific
    customer needs hampering innovation and business agility in the process.
-2. Business process <ins>integration</ins> coordinates efforts and work 
+2. Business process **integration** coordinates efforts and work 
    across organizations through data.
    Sharing data can occur between processes to enable end-to-end
    transaction processing, or across processes to allow the company 
@@ -68,7 +68,7 @@ table~\ref{tab:ekg-maturity-business-operating-model-quadrants}.
 
 | &#8203                                        | &#8203                | **Coordination**                                           | **Unification**                                                                                |
 |-----------------------------------------------|-----------------------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| <span>**Business Process Integration**</span> | <span>**High**</span> | Shared customers, products or suppliers                    | Customers or suppliers may be local or global                                                  |
+| **Business Process Integration** | **High** | Shared customers, products or suppliers                    | Customers or suppliers may be local or global                                                  |
 |                                               |                       | Impact on other business unit transactions                 | Globally integrated business processes often with support of enterprise systems                |
 |                                               |                       | Operationally unique business units or functions           | Business units with similar or overlapping responsibilities                                    |
 |                                               |                       | Autonomous business management                             | Centralized management often applying functional/process/business unit matrix                  |
@@ -76,7 +76,7 @@ table~\ref{tab:ekg-maturity-business-operating-model-quadrants}.
 |                                               |                       | Shared customer/supplier data                              | Centrally mandated database                                                                    |
 |                                               |                       | Consensus process for design of IT infrastructure services | IT decisions made centrally                                                                    |
 |                                               | _  _                  | IT application decisions made in business units            |                                                                                                |
-|                                               | <span>**Low**</span>  | **Diversification**                                        | **Replication**                                                                                |
+|                                               | **Low**  | **Diversification**                                        | **Replication**                                                                                |
 |                                               |                       | Few if any shared customers or suppliers                   | Few if any shared customers or suppliers                                                       |
 |                                               |                       | Independent transactions                                   | Independent transactions are aggregated at high level                                          |
 |                                               |                       | Operationally unique business units                        | Operationally similar business units                                                           ||
@@ -179,9 +179,9 @@ table~\ref{tab:ekg-maturity-business-operating-model-different}.
 <figure markdown>
 | &#8203                                        | &#8203                | **Coordination**                                                                                                           | **Unification**                                                                                                                     |
 |-----------------------------------------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| <span>**Business Process Integration**</span> | <span>**High**</span> | **Organic:** stream of product innovations easily made available to existing customers using existing integrated channels. | **Organic:** leverage economies of scale by introducing existing products/services in new markets; grow product line incrementally. |
+| **Business Process Integration** | **High** | **Organic:** stream of product innovations easily made available to existing customers using existing integrated channels. | **Organic:** leverage economies of scale by introducing existing products/services in new markets; grow product line incrementally. |
 |                                               | _ _                   | **Acquisition:** can acquire new customers for existing products but must integrate data.                                  | **Acquisition:** can acquire competitors to leverage existing foundation; must rip and replace infrastructure.                      |
-|                                               |  <span>**Low**</span> | **Diversification**                                                                                                        | **Replication**                                                                                                                     |
+|                                               |  **Low** | **Diversification**                                                                                                        | **Replication**                                                                                                                     |
 |                                               |                       | **Organic:** small business units may feed core business; company grows through business unit growth                       | **Organic:** replicate best practices in markets; innovations extended globally                                                     |
 | _ _                                           | _ _                   | **Acquisition:** unlimited opportunities; must ensure shareholder value                                                    | **Acquisition:** can acquire competitors to expand market reach; must rip and replace                                               |
 |                                               |                       | **Low**                                                                                                                    | **High**                                                                                                                            |

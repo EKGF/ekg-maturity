@@ -1,7 +1,7 @@
 {
   "scripts": {
     "prepare": "husky",
-    "lint:md": "markdownlint '**/*.md' --ignore node_modules --ignore .husky --ignore site"
+    "lint:md": "markdownlint '**/*.md' --ignore node_modules --ignore .husky --ignore output"
   },
   "devDependencies": {
     "@commitlint/cli": "^20.3.0",
