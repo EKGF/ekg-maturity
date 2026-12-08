@@ -12,7 +12,7 @@ generates a website at https://maturity.ekgf.org using GraphArch.
 ## Build commands
 
 Use the GraphArch command in [README.md](README.md). The production definitions
-live in `.grapharch/project.ttl`. The [docs workflow](.github/workflows/docs.yml)
+live in `.grapharch/project.ttl`. The [docs workflow](.github/workflows/grapharch.yml)
 pins the generator, builds the website and PDF, and deploys to GitHub Pages.
 
 ## Architecture

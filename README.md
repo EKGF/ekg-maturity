@@ -104,7 +104,7 @@ ASCII files.
 
 ## Build the website
 
-Use the GraphArch revision pinned in [the publishing workflow](.github/workflows/docs.yml)
+Use the GraphArch revision pinned in [the publishing workflow](.github/workflows/grapharch.yml)
 and have the PlantUML MIT renderer on your path. Run from the repository root
 with a GitHub token that can read the repository.
 
