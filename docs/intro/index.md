@@ -25,7 +25,14 @@ which capabilities to develop next.
 
 ## How the model fits together
 
-![Maturity model structure: capability pillars and maturity levels](../assets/ekg-maturity-structure.svg "grapharch:interactive-svg")
+![Four capability pillars, five maturity levels, and examples of
+capability components.][structure-light]{.only-light}
+
+![Four capability pillars, five maturity levels, and examples of
+capability components.][structure-dark]{.only-dark}
+
+[structure-light]: ../assets/ekg-maturity-structure.svg "grapharch:interactive-svg"
+[structure-dark]: ../assets/ekg-maturity-structure-dark.svg "grapharch:interactive-svg"
 
 ## Four pillars of maturity
 
