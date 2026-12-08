@@ -18,6 +18,7 @@
     .grid-line { stroke: #d4d4d4; stroke-width: 1; }
 
     @media (prefers-color-scheme: dark) {
+      svg { background-color: #15151a; }
       .level-row { fill: transparent; }
       .arrow { stroke: #fbbf24; }
       #arrowhead polygon { fill: #fbbf24; }
