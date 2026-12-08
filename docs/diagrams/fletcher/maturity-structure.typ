@@ -111,16 +111,18 @@
   ])
 }
 
-#diagram(
-  spacing: (5pt, 5pt),
-  node-inset: 0pt,
-  node((0, 0), align(left, block(width: level-width,
-    inset: (left: 9pt), text(palette.muted, weight: "bold", "Maturity level"),
-  ))),
-  node((0, 1), stack(spacing: 0pt, ..levels.map(level-label))),
-  ..pillars.enumerate().map(((index, pillar)) => node((index + 1, 0), pillar-header(index, pillar))),
-  ..pillars.enumerate().map(((index, pillar)) => node((index + 1, 1), capability-column(index, pillar))),
-)
+#scale(165%, reflow: true)[
+  #diagram(
+    spacing: (5pt, 5pt),
+    node-inset: 0pt,
+    node((0, 0), align(left, block(width: level-width,
+      inset: (left: 9pt), text(palette.muted, weight: "bold", "Maturity level"),
+    ))),
+    node((0, 1), stack(spacing: 0pt, ..levels.map(level-label))),
+    ..pillars.enumerate().map(((index, pillar)) => node((index + 1, 0), pillar-header(index, pillar))),
+    ..pillars.enumerate().map(((index, pillar)) => node((index + 1, 1), capability-column(index, pillar))),
+  )
 
-#v(6pt)
-#text(palette.muted, size: 9pt)[Highlighted bars show example capability components.]
+  #v(6pt)
+  #text(palette.muted, size: 9pt)[Highlighted bars show example capability components.]
+]
