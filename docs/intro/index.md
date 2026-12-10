@@ -1,81 +1,89 @@
 ---
-title: EKG Maturity Model
-description: Assess enterprise knowledge graph readiness across four capability pillars and five maturity levels.
-permalink: /
 aliases:
-  - /intro/
-hide:
-  - navigation
-  - toc
-grapharch:
-  hero: landing
-  feature_sections:
-    - how-the-model-fits-together
-    - four-pillars-of-maturity
-    - where-to-start
+  - /intro/executive-summary/
 ---
 
-# EKG Maturity Model
+# Executive Summary
 
-Assess your readiness for an enterprise knowledge graph and identify
-which capabilities to develop next.
+## The GenAI Reality Check
 
-[Browse the model](/pillar/)
-[Read the executive summary](executive-summary.md)
+You have decades of legacy systems. Thousands of databases. Millions of documents.
+Data in every shape, format, and quality level imaginable. Completely siloed.
+Only your human experts---your SMEs---truly understand how to use this data
+in the right context, with the right caveats, for the right decisions.
 
-## How the model fits together
+Now you want GenAI agents to bypass those humans and work directly with all
+your legacy systems and data?
 
-![Four capability pillars, five maturity levels, and examples of
-capability components.][structure-light]{.only-light}
+Really? You believe in magic?
 
-![Four capability pillars, five maturity levels, and examples of
-capability components.][structure-dark]{.only-dark}
+## The Hard Truth
 
-[structure-light]: ../assets/ekg-maturity-structure.svg "grapharch:interactive-svg"
-[structure-dark]: ../assets/ekg-maturity-structure-dark.svg "grapharch:interactive-svg"
+GenAI without context is a liability. It hallucinates. It confidently presents
+nonsense as fact. It has no understanding of your business rules, your regulatory
+constraints, your data quality issues, or the tribal knowledge locked in your
+experts' heads.
 
-## Four pillars of maturity
+Letting GenAI loose on your enterprise without proper grounding is not innovation.
+It's negligence.
 
-### Business
+## The Enterprise Knowledge Graph
 
-Connect strategy and business objectives to use cases, operating
-models, and measurable outcomes.
+An EKG is a virtual semantic and operational layer, composed on demand at
+query and execution time, that governs access to trusted facts and data products
+across all internal and relevant external systems.
 
-[Explore the Business Pillar](/pillar/business/)
+It keeps GenAI grounded in context for secure, high-quality decisions.
 
-### Organization
+The EKG doesn't replace your legacy systems. It connects them. It provides
+the semantic layer that gives meaning to your data, the governance layer that
+ensures trust, and the operational layer that makes it all work at enterprise scale.
 
-Assess leadership, ownership, delivery practices, and the skills
-needed to sustain an enterprise knowledge graph.
+## Why Maturity Matters
 
-[Explore the Organization Pillar](/pillar/organization/)
+You can't just "install" an EKG. Building one requires organizational readiness
+across multiple dimensions:
 
-### Data
+- **Business**: Strategy alignment, executive sponsorship, clear use cases
+- **Organization**: Skills, culture, governance structures, operating models
+- **Data**: Quality, lineage, semantics, master data management
+- **Technology**: Architecture, infrastructure, integration capabilities
 
-Assess data strategy, architecture, quality, and governance across
-enterprise data products.
+The EKG Maturity Model provides the industry-standard framework for assessing
+and developing these capabilities. It establishes clear criteria for measuring
+progress across five levels of maturity, helping you understand where you are,
+where you need to be, and what it takes to get there.
 
-[Explore the Data Pillar](/pillar/data/)
+## What This Model Covers
 
-### Technology
+The EKG Maturity Model defines the capabilities required for an EKG and the
+generic capabilities in any organization that are affected by EKG adoption.
 
-Assess the technology strategy, implementation capabilities, and
-interfaces that make knowledge usable.
+Each capability area provides:
 
-[Explore the Technology Pillar](/pillar/technology/)
+- A business summary explaining why it matters
+- The added value from semantic standards
+- Scoring criteria based on five maturity levels
+- Practical questions stakeholders need answered
 
-## Where to start
+## From Silos to Use Cases
 
-### Compare the five maturity levels
+Traditional IT builds a new silo for every new requirement. EKG inverts this.
+Rather than building independent applications, you build *use cases* in the EKG.
+Each use case becomes a logical component that shares data, semantics, and
+governance with every other use case.
 
-Use the level criteria to establish a baseline and decide where to
-focus improvement.
+The [Use Case Tree](https://method.ekgf.org/concept/use-case/) methodology
+breaks down strategic objectives into implementable components. For each
+component, you can assess whether your organization has the maturity to
+deliver it---and what capabilities need development if it doesn't.
 
-[Browse the maturity levels](/pillar/#levels)
+## Get Started
 
-### Understand the assessment
+The EKG Maturity Model is developed by the
+[Enterprise Knowledge Graph Forum](https://ekgf.org) (EKGF), a Managed Community
+of the [Object Management Group](https://omg.org) (OMG).
 
-See how pillars, capability areas, and dimensions fit together before
-you assess an individual capability.
-
-[Read the model overview](/intro/overview/)
+Explore the [four pillars](../pillar/index.md)---Business, Organization, Data,
+and Technology---to assess your organization's readiness for EKG and GenAI
+at enterprise scale.
